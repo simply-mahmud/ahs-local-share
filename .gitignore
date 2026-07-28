@@ -1,0 +1,16 @@
+# Node modules (Do NOT copy node_modules to school PC)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build outputs (Will be built via Setup Project.bat or npm run build)
+client/dist/
+
+# Server runtime database & uploads (Generated automatically when server runs)
+server/database.db
+server/Uploads/
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+*.log
